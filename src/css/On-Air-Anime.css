@@ -1,0 +1,268 @@
+#on-air{
+    background-color: #ffffff;
+    color: #C12FD8;
+    margin-left: 15px;
+    margin-top: 20px;
+}
+
+#arrow-lefe{
+    margin-bottom: -2px;
+    width: 24px;
+}
+
+.day{
+    background-color: #ffffff;
+    color: #000000;
+    margin-top: 50px;
+    margin-left: 22px;
+    font-size: 20px;
+}
+
+.div-all{
+    border-bottom: 1px solid #b3b3b3;
+    background-color: #fff;
+    padding-bottom: 50px;
+}
+
+.anime-news-card-air{
+  position: relative;
+  width: 337px;
+  height: 348px;
+  color: #000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  border-radius: 4px; 
+  background-color: #fff;
+}
+
+#anime_onair{
+    display: grid;
+    margin-left: 25px;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 29px;
+    width: 99%;
+    padding-top: 20px;
+    background-color: #fff;
+}
+
+.pageanime{
+  width: 100%;
+  height: 213px;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+.anime-news-card-air h3{
+  font-size: 16px;
+  margin: 5px 15px;
+  background-color: #ffffff;
+}
+
+.type_tv{
+    position: absolute;
+    bottom: 10px;
+    left: 17px;
+    width: 310px;
+    background-color: #ffffff;
+}
+
+.bouton-card{
+    display: flex;
+    background-color: #ffffff;
+    align-items: center;
+    gap: 10px;
+}
+
+.onair-logo-2{
+    width: 25px;
+    height: 25px;
+}
+
+.bouton-card a {
+    background-color: #135eff; 
+    color: #ffffff;
+    padding: 6px 14px;
+    margin-left: auto;
+    margin-bottom: 3px;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.bouton-card a:hover {
+    background-color: #658eff; 
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.anime-news-card-air p{
+    background-color: #ffffff;
+    color: #919191;
+    font-size: 14px;
+}
+
+.anime-day{
+    display: flex; 
+    background-color: #fff;
+}
+
+.anime-day img{
+    width: 43px;
+    height: 38px;
+    margin-top: 45px;
+    margin-left: 8px;
+}
+
+/* ===== TABLET (max-width: 1024px) ===== */
+@media (max-width: 1024px) {
+  #anime_onair {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 15px;
+    gap: 20px;
+    width: 97%;
+  }
+
+  .anime-news-card-air {
+    width: 100%;
+    height: auto;
+    min-height: 320px;
+  }
+
+  .type_tv {
+    width: calc(100% - 34px);
+  }
+
+  .day {
+    font-size: 18px;
+    margin-top: 35px;
+    margin-left: 15px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  #on-air {
+    margin-left: 10px;
+    margin-top: 15px;
+    font-size: 20px;
+  }
+
+  .day {
+    font-size: 17px;
+    margin-top: 25px;
+    margin-left: 10px;
+  }
+
+  .div-all {
+    padding-bottom: 30px;
+  }
+
+  #anime_onair {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 10px;
+    row-gap: 20px;
+    width: 97%;
+    padding-top: 15px;
+  }
+
+  .anime-news-card-air {
+    width: 100%;
+    height: 320px;
+    min-height: 300px;
+  }
+
+  .pageanime {
+    height: 180px;
+  }
+
+  .anime-news-card-air h3 {
+    font-size: 14px;
+    margin: 5px 10px;
+  }
+
+  .anime-news-card-air p {
+    font-size: 12px;
+  }
+
+  .type_tv {
+    width: calc(100% - 20px);
+    left: 10px;
+    bottom: 8px;
+  }
+
+  .bouton-card a {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+  .onair-logo-2 {
+    width: 20px;
+    height: 20px;
+  }
+
+  .anime-day img {
+    width: 35px;
+    height: 30px;
+    margin-top: 35px;
+    margin-left: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  #anime_onair {
+    grid-template-columns: repeat(1, 1fr);
+    margin-left: 8px;
+    margin-right: 8px;
+    width: calc(100% - 16px);
+    row-gap: 15px;
+  }
+
+  .anime-news-card-air {
+    width: 100%;
+    min-height: 280px;
+  }
+
+  .pageanime {
+    height: 200px;
+  }
+
+  .anime-news-card-air h3 {
+    font-size: 15px;
+    margin: 8px 12px;
+  }
+
+  .type_tv {
+    width: calc(100% - 24px);
+    left: 12px;
+    bottom: 10px;
+  }
+
+  .bouton-card {
+    gap: 8px;
+  }
+
+  .bouton-card a {
+    font-size: 13px;
+    padding: 5px 12px;
+  }
+
+  .day {
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 8px;
+  }
+
+  .div-all {
+    padding-bottom: 20px;
+  }
+
+  .anime-day img {
+    width: 30px;
+    height: 26px;
+    margin-top: 17px;
+    margin-left: 4px;
+  }
+}

@@ -1,0 +1,492 @@
+[
+    {
+        "id": 1,
+        "name": "The Blue Wolves of Mibu Season 2",
+        "day": "วันพฤหัสบดี",
+        "type": "Action x Historical x Samurai",
+        "img": "https://staticg.sportskeeda.com/editor/2024/08/22a7d-17248789782420-1920.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "ภาคต่อของเรื่องราวกลุ่มชินเซ็นกุมิ ในยุคบาคุมัตสึ กับการต่อสู้เพื่อความยุติธรรมที่เข้มข้นขึ้น",
+        "trailer": "https://www.youtube.com/results?search_query=The+Blue+Wolves+of+Mibu+Season+2+trailer"
+    },
+    {
+        "id": 2,
+        "name": "เก่งรอบด้านแต่ไร้ทีเด็ด เลยถูกเฉดหัวจากปาร์ตี้ผู้กล้า",
+        "day": "วันพฤหัสบดี",
+        "type": "Fantasy x Adventure",
+        "img": "https://image.tmdb.org/t/p/w780/swefPajdX6SMpxAdfm3qoaTyZYV.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "เรื่องราวของนักดาบเวทมนตร์ที่ทำได้ทุกอย่างแต่ไม่สุดสักทาง จนถูกไล่ออกจากปาร์ตี้และต้องมาใช้ชีวิตสโลว์ไลฟ์",
+        "trailer": "https://www.youtube.com/watch?v=liJZJU_oRj4"
+    },
+    {
+        "id": 3,
+        "name": "ทามอนคุง ตอนนี้อยู่โหมดไหน!?",
+        "day": "วันพฤหัสบดี",
+        "type": "Romance x Comedy x Idol",
+        "img": "https://tse4.mm.bing.net/th/id/OIP.1p_9RyOMJAtBiMyGqNhr9wHaEK?pid=ImgDet&w=474&h=266&rs=1&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+
+        ],
+        "Synopsis": "เรื่องราวของแฟนคลับสาวที่ได้ทำงานบ้านให้ไอดอลหนุ่มหน้าหล่อ แต่กลับพบว่าตัวจริงของเขาช่างมืดมนเหลือเกิน",
+        "trailer": "https://www.youtube.com/watch?v=3eCxX6TG1AI"
+    },
+    {
+        "id": 4,
+        "name": "MF Ghost",
+        "day": "วันเสาร์",
+        "type": "Racing x Action x Seinen",
+        "img": "https://mfg-anime.com/img/ogp_2.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+        ],
+        "Synopsis": "การแข่งขันรถยนต์บนถนนหลวงในอนาคตอันใกล้ สานต่อตำนาน Initial D ด้วยรถ Toyota 86",
+        "trailer": "https://www.youtube.com/watch?v=78XWSUME8Ps"
+    },
+    {
+        "id": 5,
+        "name": "ผู้กล้าโทษประหาร (The Executed Sage)",
+        "day": "วันเสาร์",
+        "type": "Dark Fantasy x Action",
+        "img": "https://image.tmdb.org/t/p/original/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/7549da6cad61e111240e3acb8d46e93c.png",
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+
+        ],
+        "Synopsis": "เมื่อผู้กล้าถูกทรยศและถูกสั่งประหาร เขาจึงฟื้นคืนชีพขึ้นมาในฐานะราชาแห่งความตายเพื่อล้างแค้นมนุษยชาติ",
+        "trailer": "https://www.youtube.com/results?search_query=The+Executed+Sage+Is+Reincarnated+as+a+Lich+anime+trailer"
+    },
+    {
+        "id": 6,
+        "name": "Fate/Strange Fake",
+        "day": "วันอาทิตย์",
+        "type": "Action x Fantasy x Supernatural",
+        "img": "https://tse1.mm.bing.net/th/id/OIP.VHK7yHaBHy-IKkkRK2-jFAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "สงครามจอกศักดิ์สิทธิ์ปลอมที่เกิดขึ้นในอเมริกา เหล่าวิญญาณวีรชนและมาสเตอร์ต้องเข้าห้ำหั่นกันในดินแดนใหม่",
+        "trailer": "https://www.youtube.com/watch?v=5OodYoaUqrc"
+    },
+    {
+        "id": 7,
+        "name": "จอมเวทผู้มองเห็นทุกสิ่ง คุนอน (Kunon the Sorcerer)",
+        "day": "วันอาทิตย์",
+        "type": "Fantasy x Magic x School",
+        "img": "https://tse2.mm.bing.net/th/id/OIP.f00loqvzWsFAJBBUenzU5gHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/d46070b822311430aba920738b53b573.png"
+        ],
+        "Synopsis": "คุนอน เด็กหนุ่มตาบอดที่มุ่งมั่นสร้างดวงตาใหม่ด้วยเวทมนตร์ จนนำไปสู่การค้นพบทางเวทมนตร์ที่ยิ่งใหญ่",
+        "trailer": "https://www.youtube.com/shorts/5vAqijqC7Nk"
+    },
+    {
+        "id": 8,
+        "name": "Hana Kimi สับขั้วมาลุ้นรัก",
+        "day": "วันอาทิตย์",
+        "type": "Romance x School x Comedy",
+        "img": "https://image.tmdb.org/t/p/w780/4OvVR0takLMEP7pKssP3QjkOtzj.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "สาวน้อยที่ปลอมตัวเป็นผู้ชายเข้าไปเรียนในโรงเรียนชายล้วนเพื่อใกล้ชิดกับนักกีฬากระโดดสูงที่เธอชื่นชม",
+        "trailer": "https://www.youtube.com/watch?v=nOT_qn5rD4k"
+    },
+    {
+        "id": 9,
+        "name": "Journal with Witch",
+        "day": "วันจันทร์",
+        "type": "Fantasy x Slice of Life",
+        "img": "https://i.pinimg.com/736x/a3/50/ab/a350abed44b17dccdd5857fe8a83b490.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "บันทึกการเดินทางและชีวิตประจำวันอันแสนอบอุ่นในโลกเวทมนตร์ของแม่มดและเพื่อนร่วมทาง",
+        "trailer": "https://www.youtube.com/watch?v=ojNMBB4Sygw"
+    },
+    {
+        "id": 10,
+        "name": "My Hero Academia: Vigilantes Season 2",
+        "day": "วันจันทร์",
+        "type": "Action x Superhero",
+        "img": "https://4kwallpapers.com/images/walls/thumbs_2t/22366.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+        ],
+        "Synopsis": "เรื่องราวของเหล่าฮีโร่นอกกฎหมายที่ปฏิบัติการในมุมมืดของสังคม ก่อนเหตุการณ์ในภาคหลักจะเริ่มต้นขึ้น",
+        "trailer": "https://www.youtube.com/results?search_query=My+Hero+Academia+Vigilantes+anime+trailer"
+    },
+    {
+        "id": 11,
+        "name": "Golden Kamuy Season 5",
+        "day": "วันจันทร์",
+        "type": "Action x Adventure x Historical",
+        "img": "https://tse1.mm.bing.net/th/id/OIP.Jz4TvG80r82hvuLcanF9-QHaEo?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+        ],
+        "Synopsis": "บทสรุปของการตามล่าขุมทองฮอกไกโด การต่อสู้ระหว่างสุกิโมโตะและกองพลที่ 7 กำลังจะถึงจุดตัดสิน",
+        "trailer": "https://www.youtube.com/watch?v=OmVXY2I3xRQ"
+    },
+    {
+        "id": 12,
+        "name": "เลิฟคอมกับเพื่อนสมัยเด็กน่ะเหรอ เพ้อเจ้อทั้งเพ",
+        "day": "วันจันทร์",
+        "type": "Romance x Comedy x School",
+        "img": "https://tse3.mm.bing.net/th/id/OIP.ywdx0sxEu0yWeFwFjToSYwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png"
+        ],
+        "Synopsis": "เรื่องราวความรักวุ่นๆ ของพระเอกที่ไม่อินกับพล็อตเพื่อนสมัยเด็ก แต่ดันต้องมาพัวพันกับสาวเพื่อนสมัยเด็กสุดน่ารัก",
+        "trailer": "https://www.youtube.com/results?search_query=%E0%B9%80%E0%B8%A5%E0%B8%B4%E0%B8%9F%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%A2%E0%B9%80%E0%B8%94%E0%B9%87%E0%B8%81%E0%B8%99%E0%B9%88%E0%B8%B0%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B8%AD+%E0%B9%80%E0%B8%9E%E0%B9%89%E0%B8%AD%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%AD%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%9E+trailer"
+    },
+    {
+        "id": 13,
+        "name": "คิมเมะ คลีนนิ่ง สะอาดนิ้งไม่ทิ้งรอย",
+        "day": "วันอังคาร",
+        "type": "Crime x Drama x Mystery",
+        "img": "https://media.online-station.net/images/2025/12/9a382c3b5f1fef8a2987a23e9f191c72.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/7549da6cad61e111240e3acb8d46e93c.png"
+        ],
+        "Synopsis": "เรื่องราวของตระกูลนักทำความสะอาดที่ไม่ได้ทำแค่ความสะอาดบ้าน แต่รวมถึงการ 'เก็บกวาด' เรื่องราวสกปรกในโลกใต้ดิน",
+        "trailer": "https://www.youtube.com/results?search_query=Kirei+ni+Shite+Moraemasu+ka+anime+trailer"
+    },
+    {
+        "id": 14,
+        "name": "ในปาร์ตี้ผู้กล้ามีสาวน่ารักเลยลองสารภาพรักซะเลย",
+        "day": "วันอังคาร",
+        "type": "Romance x Fantasy x Comedy",
+        "img": "https://cms.dmpcdn.com/movie/2026/01/05/3af4fc60-e9e2-11f0-b0ae-bf06c5ee85a8_webp_original.webp",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "เมื่อสมาชิกปาร์ตี้ผู้กล้าตัดสินใจจีบสาวในทีม แทนที่จะมุ่งเน้นแต่การปราบจอมมาร ความรักกลางสนามรบจึงเกิดขึ้น",
+        "trailer": "https://www.youtube.com/results?search_query=Yuusha+Party+ni+Kawaii+Ko+ga+Ita+no+de+anime+trailer"
+    },
+    {
+        "id": 15,
+        "name": "หนุ่มบัญชีบ้างานกุมชะตาชาวต่างโลก",
+        "day": "วันอังคาร",
+        "type": "Isekai x Fantasy x Economy",
+        "img": "https://www.phoenixnext.com/media/brand/tmp/_M_Isekai_no_Sata_KV_1.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "นักบัญชีหนุ่มที่ถูกอัญเชิญไปต่างโลก และใช้ความรู้ด้านการเงินและการบริหารจัดการเพื่อกอบกู้อาณาจักรที่ถังแตก",
+        "trailer": "https://www.youtube.com/watch?v=COFQM3MB9Gk"
+    },
+    {
+        "id": 16,
+        "name": "ดาร์วิน พันธุ์อุบัติใหม่ (Darwin's Game)",
+        "day": "วันอังคาร",
+        "type": "Action x Sci-Fi x Survival",
+        "img": "https://news.dexclub.com/wp-content/uploads/2024/05/Darwin-Jihen-Anime-Teaser-Thumb.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/7549da6cad61e111240e3acb8d46e93c.png"
+        ],
+        "Synopsis": "การดิ้นรนเอาชีวิตรอดในเกมมรณะที่มอบพลังพิเศษให้กับผู้เล่น โดยมีวิวัฒนาการเป็นเดิมพัน",
+        "trailer": "https://www.youtube.com/watch?v=EWkVZCYzOKA"
+    },
+    {
+        "id": 17,
+        "name": "จูนเสียงใจไปสุดฝัน Mayonaka Heart Tune",
+        "day": "วันอังคาร",
+        "type": "Romance x School x Music",
+        "img": "https://tse2.mm.bing.net/th/id/OIP.Z-sEVxbhr6zhl8N_SbdIYQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "พระเอกตามหาเสียงของนักจัดรายการวิทยุสาวปริศนา โดยมี 4 สาวชมรมกระจายเสียงเป็นผู้ต้องสงสัย",
+        "trailer": "https://www.youtube.com/watch?v=NH-k0RwQHvc"
+    },
+    {
+        "id": 18,
+        "name": "The Case Book of Arne",
+        "day": "วันพุธ",
+        "type": "Mystery x Supernatural x Vampire",
+        "img": "https://th.bing.com/th/id/R.03392fc725492bb79efad08b6f346e2f?rik=PtW2kYlxEvVpZw&pid=ImgRaw&r=0",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "การสืบสวนคดีเหนือธรรมชาติของแวมไพร์นักสืบ Arne และสาวน้อยลูกขุนนางผู้ชื่นชอบเรื่องลึกลับ",
+        "trailer": "https://www.youtube.com/watch?v=pG7apLPXVQM"
+    },
+    {
+        "id": 19,
+        "name": "เกิดใหม่มาเป็นผู้สูงศักดิ์ Noble Reincarnation",
+        "day": "วันพุธ",
+        "type": "Isekai x Fantasy x Action",
+        "img": "https://media.online-station.net/images/2025/10/faf93a82ea8e2214e62ccaac7fc39a1c.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "เด็กหนุ่มที่เกิดใหม่เป็นลูกชายคนที่ 13 ของขุนนางบ้านนอก ต้องใช้พรสวรรค์เวทมนตร์เพื่อสร้างความยิ่งใหญ่",
+        "trailer": "https://www.youtube.com/watch?v=E0Tf5DDzbCk"
+    },
+    {
+        "id": 20,
+        "name": "ตำนานใหม่ ซามูไร ทรูปเปอร์ (Samurai Troopers New Era)",
+        "day": "วันพุธ",
+        "type": "Action x Sci-Fi x Armor",
+        "img": "https://news.dexclub.com/wp-content/uploads/2025/06/Yoroi-Shin-Den-Samurai-Troopers-Thumb.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/d46070b822311430aba920738b53b573.png"
+        ],
+        "Synopsis": "การกลับมาของตำนานเกราะซามูไร กับเหล่านักรบรุ่นใหม่ที่ต้องสวมเกราะเพื่อปกป้องโลกจากปีศาจร้าย",
+        "trailer": "https://www.youtube.com/results?search_query=Samurai+Troopers+New+Era+trailer"
+    },
+    {
+        "id": 21,
+        "name": "An Adventurer's Daily Grind at Age 29",
+        "day": "วันพฤหัสบดี",
+        "type": "Fantasy x Slice of Life",
+        "img": "https://cdn.kmanga.kodansha.com/static/titles/10660/title_grid_wide_202512231444484ab9952f8f4e52b0a3bfd1690c60d7cc.png",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "ชีวิตประจำวันของนักผจญภัยวัยทำงานที่ไม่ได้หวังกู้โลก แต่ขอแค่ใช้ชีวิตสงบสุขและทำงานหาเลี้ยงชีพไปวันๆ",
+        "trailer": "https://www.youtube.com/watch?v=vz4eQNic5do"
+    },
+    {
+        "id": 22,
+        "name": "SLAVE ทาสสุดแกร่งแห่งหน่วยป้องกันอสูร Season 2",
+        "day": "วันพฤหัสบดี",
+        "type": "Action x Fantasy x Ecchi",
+        "img": "https://i.ytimg.com/vi/6S3bb0Arkos/maxresdefault.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/d46070b822311430aba920738b53b573.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "ยูกิและเคียวกะกับการต่อสู้ครั้งใหม่ในมิติอสูร พร้อมกับรูปแบบทาสใหม่ๆ ที่ทรงพลังและวาบหวิวยิ่งกว่าเดิม",
+        "trailer": "https://www.youtube.com/watch?v=D5mcjHfomzs"
+    },
+    {
+        "id": 23,
+        "name": "รักใส ใจละมุน กับคุณที่มองไม่เห็น (The Girl I Like Forgot Her Glasses)",
+        "day": "วันพฤหัสบดี",
+        "type": "Romance x School x Comedy",
+        "img": "https://borkormee.com/wp-content/uploads/2023/10/20230707-00000025-1024x576.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "เรื่องราวความรักสุดน่ารักของหนุ่มแว่นกับสาวเพื่อนร่วมชั้นที่มักจะลืมแว่นตา ทำให้เกิดโมเมนต์ชวนเขินอยู่เสมอ",
+        "trailer": "https://www.youtube.com/results?search_query=The+Girl+I+Like+Forgot+Her+Glasses+trailer"
+    },
+    {
+        "id": 24,
+        "name": "มหาเวทย์ผนึกมาร Season 3 (Jujutsu Kaisen S3)",
+        "day": "วันพฤหัสบดี",
+        "type": "Action x Supernatural x Dark Fantasy",
+        "img": "https://i.ytimg.com/vi/fsIlltMuRSM/maxresdefault.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/7549da6cad61e111240e3acb8d46e93c.png",
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "บทสรุปของเกมคัดสรร (Culling Game) และการต่อสู้ที่ดุเดือดที่สุดเพื่อตัดสินชะตากรรมของโลกไสยเวท",
+        "trailer": "https://www.youtube.com/watch?v=OogqtP3BvJY"
+    },
+    {
+        "id": 25,
+        "name": "แม่มดแชมปิญอง Champignon Witch",
+        "day": "วันพฤหัสบดี",
+        "type": "Fantasy x Magic x Adventure",
+        "img": "https://tse2.mm.bing.net/th/id/OIP.8LFrMBNL2OSfl4KWaZv7mAHaD5?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "แม่มดเห็ดผู้ใช้สปอร์เวทมนตร์ต้องออกเดินทางเพื่อค้นหาความลับของป่าและปกป้องธรรมชาติ",
+        "trailer": "https://www.youtube.com/watch?v=r5njQsbPcBs"
+    },
+    {
+        "id": 26,
+        "name": "ทำไงได้ คนมันรักไปแล้ว Season 2",
+        "day": "วันศุกร์",
+        "type": "Romance x Slice of Life",
+        "img": "https://image.tmdb.org/t/p/w780/hGrWgrPb80Mbbx3hFqsf0welxLu.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+        ],
+        "Synopsis": "ภาคต่อของความรักที่เติบโตขึ้น ระหว่างความสัมพันธ์ที่ซับซ้อนแต่เต็มไปด้วยความอบอุ่นหัวใจ",
+        "trailer": "https://www.youtube.com/watch?v=hssHUU9MmJQ"
+    },
+    {
+        "id": 27,
+        "name": "DARK MOON: แท่นบูชาพระจันทร์",
+        "day": "วันศุกร์",
+        "type": "Supernatural x Fantasy x Vampire",
+        "img": "https://i0.wp.com/anmtv.com.br/wp-content/uploads/2024/09/Dark-moon.jpg?resize=800%2C400&ssl=1",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png"
+        ],
+        "Synopsis": "เรื่องราวของแวมไพร์หนุ่ม 7 คนกับมนุษย์หมาป่า 4 คน และหญิงสาวปริศนาที่มีพลังลึกลับเกี่ยวพันกับชะตาของโลก",
+        "trailer": "https://www.youtube.com/watch?v=Kt1ve5OQZyE"
+    },
+    {
+        "id": 28,
+        "name": "HELL MODE อยากเล่นโหด ขอโหมดนรก",
+        "day": "วันเสาร์",
+        "type": "Isekai x Fantasy x Game",
+        "img": "https://www.phoenixnext.com/media/brand/tmp/_LN_Hell_Mode_KV.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "เกมเมอร์สายฮาร์ดคอร์ที่ถูกอัญเชิญไปต่างโลกในโหมด 'Hell Mode' ที่ยากนรกแตก แต่ผลตอบแทนก็คุ้มค่าที่จะเสี่ยง",
+        "trailer": "https://www.youtube.com/watch?v=XT6972aHC5A"
+    },
+    {
+        "id": 29,
+        "name": "Dead Account พิฆาตบัญชีมรณะ",
+        "day": "วันเสาร์",
+        "type": "Action x Supernatural x Modern Fantasy",
+        "img": "https://media.online-station.net/images/m/2026/01/31caff1def796aa676a9f0ca63bd40c7.webp",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+        ],
+        "Synopsis": "การต่อสู้กับวิญญาณร้ายที่สิงอยู่ในบัญชีโซเชียลมีเดีย เพื่อปลดปล่อยผู้คนที่ถูกครอบงำในโลกออนไลน์",
+        "trailer": "https://www.youtube.com/watch?v=2T1UomaV1JY"
+    },
+    {
+        "id": 30,
+        "name": "TRIGUN STARGAZE",
+        "day": "วันเสาร์",
+        "type": "Action x Sci-Fi x Adventure",
+        "img": "https://tse3.mm.bing.net/th/id/OIP.zaXulySKMvgu6_o219R3qAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+        ],
+        "Synopsis": "บทสรุปการเดินทางของ วาช เดอะ สแตมพีด การเผชิญหน้าครั้งสุดท้ายกับพี่ชาย ท่ามกลางดวงดาวที่แห้งแล้ง",
+        "trailer": "https://www.youtube.com/watch?v=k92_HI-SJrc"
+    },
+    {
+        "id": 31,
+        "name": "ผู้กล้าสวะ Scum of the Brave",
+        "day": "วันอาทิตย์",
+        "type": "Dark Fantasy x Anti-Hero",
+        "img": "https://tse1.mm.bing.net/th/id/OIP.Oqlm6cP60AsgfSfkjR7rVAHaFN?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/d46070b822311430aba920738b53b573.png"
+        ],
+        "Synopsis": "เมื่อผู้ถูกเลือกให้เป็นผู้กล้ากลับเป็นคนที่มีนิสัยเลวร้ายที่สุด การกอบกู้โลกด้วยวิธีการสกปรกจึงเริ่มขึ้น",
+        "trailer": "https://www.youtube.com/watch?v=HQO3-lKPRxk"
+    },
+    {
+        "id": 32,
+        "name": "คายะจังไม่กลัวหรอกนะ (Kaya-chan wa Kowakunai)",
+        "day": "วันอาทิตย์",
+        "type": "Horror x Action x Supernatural",
+        "img": "https://tse2.mm.bing.net/th/id/OIP._i25ZGNuzPjeCDd6M7bMLAHaD5?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+        ],
+        "Synopsis": "เด็กอนุบาลที่มีพลังวิญญาณสุดแกร่ง คอยจัดการภูตผีปีศาจรอบตัวอย่างเงียบๆ โดยที่คนรอบข้างไม่รู้ตัว",
+        "trailer": "https://www.youtube.com/watch?v=Kx5Nhoku5Ig"
+    },
+    {
+        "id": 33,
+        "name": "ลุ้นรักฉบับคู่ต่างขั้ว (You Were Experienced, I Was Not)",
+        "day": "วันจันทร์",
+        "type": "Romance x School x Comedy",
+        "img": "https://tse1.mm.bing.net/th/id/OIP.zi8p-CKLxuYIvjBUyNckdAHaFO?rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/7549da6cad61e111240e3acb8d46e93c.png",
+            "https://media.online-station.net/images/2025/05/62e017461b3d47526ad3b36231aae0ec.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png"
+        ],
+        "Synopsis": "ความรักระหว่างหนุ่มจืดชืดกับสาวแกลสุดฮอต ที่เริ่มต้นจากการสารภาพรักเพราะเกมลงโทษ แต่กลับกลายเป็นความรักจริงจัง",
+        "trailer": "https://www.youtube.com/results?search_query=You+Were+Experienced+I+Was+Not+anime+trailer"
+    },
+    {
+        "id": 34,
+        "name": "องค์หญิงได้เวลาทรมานแล้วค่ะ Season 2",
+        "day": "วันพุธ",
+        "type": "Comedy x Fantasy x Food",
+        "img": "https://news.dexclub.com/wp-content/uploads/2023/06/Hime-Sama-Goumon-No-Jikan-Desu-Anime-Thumb.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "องค์หญิงที่ถูกจับตัวไป 'ทรมาน' ด้วยของอร่อยและการพักผ่อนสุดฟิน จนต้องยอมจำนนบอกความลับอาณาจักรทุกที",
+        "trailer": "https://www.youtube.com/watch?v=tBPgec-zIuk"
+    },
+    {
+        "id": 35,
+        "name": "เกิดใหม่เป็นลูกโอชิ Season 3 (Oshi no Ko S3)",
+        "day": "วันพฤหัสบดี",
+        "type": "Drama x Supernatural x Showbiz",
+        "img": "https://image.tmdb.org/t/p/w780/8mGDfnXZBuecSFKVAVMmYki72Gf.jpg",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/7549da6cad61e111240e3acb8d46e93c.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "ความดำมืดในวงการบันเทิงเข้มข้นขึ้น อควาเข้าใกล้ความจริงเกี่ยวกับการตายของไอ และแผนการล้างแค้นกำลังจะบรรลุผล",
+        "trailer": "https://www.youtube.com/results?search_query=Oshi+no+Ko+Season+3+trailer"
+    },
+    {
+        "id": 36,
+        "name": "Frieren คำอธิษฐานในวันที่จากลา Season 2",
+        "day": "วันพฤหัสบดี",
+        "type": "Fantasy x Adventure x Drama",
+        "img": "https://tse2.mm.bing.net/th/id/OIP.SW6_MuawD_Zgxh7waF9WSQHaEK?w=1024&h=576&rs=1&pid=ImgDetMain&o=7&rm=3",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/7549da6cad61e111240e3acb8d46e93c.png",
+            "https://media.online-station.net/images/2025/05/63f9c2aaec70dee4e35d0a0c70fb873e.png",
+            "https://media.online-station.net/images/2025/05/ff2ba34783ff6deeff6c78bd4a725550.png",
+            "https://media.online-station.net/images/2025/05/4057d12a32120c3d627f6ed3bf93dc0a.png"
+        ],
+        "Synopsis": "การเดินทางของเอลฟ์สาวฟรีเรนยังคงดำเนินต่อไป มุ่งสู่ดินแดนทางเหนือเพื่อพูดคุยกับวิญญาณของผู้กล้าฮิมเมลอีกครั้ง",
+        "trailer": "https://www.youtube.com/watch?v=fZbDQxd4Bbc"
+    },
+    {
+        "id": 7,
+        "name": "เจ้าหญิงกระบอกไม้ไผ่ ในโลกเมตาเวิร์ส",
+        "day": "วันเสาร์",
+        "type": "Sci-Fi x Fantasy x Folklore",
+        "img": "https://img.zestbuy.co.th/7150585901524443217/c6005c5a13c24b229c9a3d05a45cbb36.jpg?x-image-process=image/resize,m_pad,w_800,color_FFFFFF,limit_0/imageslim/marker,u_plus",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/7549da6cad61e111240e3acb8d46e93c.png"
+        ],
+        "Synopsis": "ตำนานเจ้าหญิงคางุยะที่ถูกตีความใหม่ในโลก Virtual Reality การตามหาตัวตนที่แท้จริงในโลกดิจิทัล",
+        "trailer": "https://www.youtube.com/watch?v=yGYbPKy10Sw"
+    },
+    {
+        "id": 38,
+        "name": "Medalist Season 2",
+        "day": "ไม่ระบุ",
+        "type": "Sports x Drama x Figure Skating",
+        "img": "https://otakuusamagazine.com/wp-content/uploads/2025/03/medalist-season-2-announcement-visual-e1743268608360.webp",
+        "On-Air": [
+            "https://media.online-station.net/images/2025/05/863ac7d16134b44a1db8b0da74097055.png"
+        ],
+        "Synopsis": "อิโนริกับโค้ชซึคาสะ มุ่งสู่การแข่งขันระดับชาติ บนลานน้ำแข็งที่เต็มไปด้วยความฝันและหยาดเหงื่อ",
+        "trailer": "https://www.youtube.com/watch?v=mTZl4jDHrTw"
+    }
+]

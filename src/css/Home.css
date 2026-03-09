@@ -1,0 +1,661 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #F5F5F5;
+}
+body {
+  background-color: #F5F5F5; 
+  width: 100%;
+  min-height: 100vh; 
+}
+
+#div-main {
+  margin: 20px auto; 
+  padding: 20px;
+  min-height: auto;
+  height: auto;
+  width: 65%;
+  background-color: white;
+  border-radius: 7px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+  background-image: linear-gradient(to bottom, #C12FD8 4px, white 4px);
+}
+
+.first-anime {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  background-color: white;
+  border-radius: 15px;
+  padding: 50px 10px;
+}
+.first-anime img {
+  width: 100%;
+  height: 500px;
+  display: block;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.first-anime img:hover {
+  transform: scale(1.01);
+}
+
+#first-anime-title {
+  position: absolute;
+  bottom: 30px;
+  left: 20px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0);
+  padding: 5px 10px;
+}
+
+.first-anime p {
+  position: absolute;
+  bottom: 0px;
+  left: 20px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0);
+  padding: 5px 10px;
+}
+
+#news-top {
+  position: absolute;
+  bottom: 75px;
+  left: 28px;
+  color: white;
+  background-color: red;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+#detail_1{
+  display: flex;
+  margin: 90px 20px;
+  background-color: white;
+}
+
+#detail_2{
+  background-color: white;
+}
+
+#detail_head{
+  display: flex;
+  color: #C12FD8;
+  background-color: white;
+}
+#star{
+  width: 40px;
+  height: 40px;
+}
+#arrow{
+  width: 30px;
+  height: 30px;
+  margin-top: 11px;
+}
+#detail_head a{
+  margin-left: 510px;
+  text-decoration: none;
+  background-color: white;
+  color: #C12FD8;
+  font-size: 18px;
+  padding-top: 15px;
+}
+
+#detail_head a:hover{
+  color: #f3beea;
+}
+#detail_head span{
+    font-size: 23px;
+}
+#detail_head h2{
+  background-color: white;
+  color: #000000;
+}
+
+#detail_content{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 25px;
+  width: 800px;
+  padding-top: 20px;
+  background-color: #fff;
+}
+
+.anime-news-card{
+  position: relative;
+  width: 337px;
+  height: 358px;
+  color: #000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  border-radius: 4px; 
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.4s ease;
+}
+.anime-news-card:hover{
+  transform: scale(1.04);
+}
+.anime-news-card img{
+  width: 100%;
+  height: 213px;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+.anime-news-card h3{
+  font-size: 18px;
+  margin: 5px 15px;
+  background-color: #ffffff;
+}
+
+#detail{
+  font-size: 12px;
+  margin: 5px 15px;
+  background-color: #ffffff;
+  color: #797979;
+}
+
+.anime-news-card h5{
+  font-weight: normal;
+  font-size: 13px;
+  background-color: #C12FD8;
+  position: absolute;
+  bottom: 317px;
+  margin: 0 14px;
+  padding: 4px 13px;
+  color: white;
+  border-radius: 20px;
+}
+
+#detail_ad {
+  height: auto;
+  display: block;
+  width: 400px;
+  background-color: white;
+}
+
+#ad1{
+  width: 300px;
+  height: 560px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  background-color: white;
+  color: #000;
+  overflow: hidden;
+  min-height: fit-content;
+  border-radius: 4px;
+}
+
+#ad1 h3{
+  background-color: white;
+  
+}
+#news-grap{
+  display: flex;
+  background-color: #ffffff;
+  margin: 15px;
+  padding-top: 20px;
+}
+#grap{
+  width: 40px;
+  height: 32px;
+  margin-right: 2px;
+}
+#news-grap-2{
+  display: flex;
+  background-color: #C12FD8;
+}
+#news-grap-2 img{
+  width: 35px;
+  height: 35px;
+  margin-top: 30px;
+  margin-left: 20px;
+  margin-right: 5px;
+}
+#ad2{
+  width: 300px;
+  min-height: fit-content;
+  margin-top: 20px;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  background-color: #C12FD8;
+  overflow: hidden;
+  color: #ffffff;
+}
+#ad2 h3{
+  background-color: #C12FD8;
+  padding-top: 30px;
+  margin-right: 10px;
+  margin-bottom: 20px;
+}
+
+.popular-news-card{
+  display: flex;
+  margin-bottom: 15px;
+  background-color: #ffffff;
+  padding-left: 20px;
+  transition: transform 0.3s ease;
+}
+.popular-news-card:hover{
+  transform: scale(1.03);
+}
+.img_name{
+  width: 80px;
+  height: 100px;
+  border-radius: 4px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  
+}
+
+.popular-news-card h5{
+  margin-left: 10px;
+  margin-top: 15px;
+  margin-right: 10px;
+  background-color: #ffffff;
+}
+
+.popular-news-card h4{
+  background-color: #ffffff;
+  margin-top: 35px;
+  margin-left: 8px;
+  margin-right: 13px;
+}
+
+.schedule-card{
+  display: flex;
+  margin-bottom: 15px;
+  background-color: #C12FD8;
+  padding-left: 10px;
+  max-height: fit-content;
+  transition: transform 0.3s ease;
+}
+.schedule-card:hover{
+  transform: scale(1.03);
+}
+.onair-logo-1{
+  width: 80px;
+  height: 100px;
+  border-radius: 4px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  
+}
+
+.schedule-card h5{
+  background-color: #C12FD8;
+}
+
+.schedule-card h4{
+  background-color: #C12FD8;
+  margin : 40px 15px;
+}
+
+.schedule-card p{
+  background-color: #C12FD8;
+  color: #ffebeb;
+  font-size: 10px;
+  margin: 5px 0px;
+}
+
+.schedule-card-name{
+  display: flex;
+  flex-direction: column;
+  background-color: #C12FD8;
+  justify-content: center;
+  margin: 8px 15px;
+}
+
+.schedule-card-img{
+  display: flex;
+  background-color: #C12FD8;
+}
+
+.onair-logo{
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  margin-top: 4px;
+  margin-right: 6px;
+  object-fit: cover;
+  
+}
+
+
+.time_view{
+  position: absolute;
+  display: flex;
+  background-color: #ffffff;
+  bottom: 15px;
+}
+
+.time_view img{
+  width: 25px;
+  height: 22px;
+  margin-left: 15px;
+}
+
+.time{
+  font-size: 12px;
+  background-color: #ffffff;
+  color: #797979;
+  margin-right: 3px;
+  padding-top: 2px;
+}
+
+/* ========================================= */
+/* RESPONSIVE DESIGN FOR MOBILE & IPHONE */
+/* ========================================= */
+
+/* Tablet - iPad (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+  #div-main {
+    width: 85%;
+    padding: 15px;
+    margin: 15px auto;
+  }
+
+  #detail_1 {
+    flex-direction: column;
+    margin: 40px 10px;
+  }
+
+  #detail_content {
+    width: 100%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .anime-news-card {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  #detail_ad {
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  #ad1, #ad2 {
+    width: 48%;
+    max-width: 350px;
+  }
+
+  #detail_head a {
+    margin-left: 140px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile - iPhone (max-width: 767px) */
+@media screen and (max-width: 767px) {
+  #div-main {
+    width: 95%;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 5px;
+  }
+
+  .first-anime {
+    height: 300px;
+    padding: 20px 5px;
+  }
+
+  .first-anime img {
+    height: 300px;
+  }
+
+  #first-anime-title {
+    font-size: 18px;
+    bottom: 40px;
+    left: 15px;
+  }
+
+  .first-anime p {
+    font-size: 12px;
+    bottom: 10px;
+    left: 15px;
+  }
+
+  #news-top {
+    bottom: 65px;
+    left: 15px;
+    font-size: 12px;
+    padding: 4px 12px;
+  }
+
+  #detail_1 {
+    flex-direction: column;
+    margin: 30px 5px;
+  }
+
+  #detail_head {
+    flex-wrap: wrap;
+  }
+
+  #star {
+    margin-top:  5px;
+    width: 30px;
+    height: 30px;
+  }
+
+  #detail_head h2 {
+    margin-top:  6px;
+    font-size: 18px;
+  }
+
+  #detail_head a {
+    width: 100%;
+    text-align: right;
+    font-size: 16px;
+  }
+
+  #detail_content {
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 20px;
+    padding-top: 15px;
+  }
+
+  .anime-news-card {
+    width: 100%;
+    height: auto;
+    min-height: 320px;
+  }
+
+  .anime-news-card img {
+    height: 180px;
+  }
+
+  .anime-news-card h3 {
+    font-size: 16px;
+    margin: 8px 12px;
+  }
+
+  #detail {
+    font-size: 11px;
+    margin: 5px 12px;
+  }
+
+  .anime-news-card h5 {
+    font-size: 11px;
+    padding: 3px 10px;
+    bottom: auto;
+    top: 10px;
+    left: 10px;
+    margin: 0;
+  }
+
+  .time_view {
+    bottom: 10px;
+  }
+
+  .time_view img {
+    width: 20px;
+    height: 18px;
+    margin-left: 12px;
+  }
+
+  .time {
+    font-size: 11px;
+  }
+
+  #detail_ad {
+    width: 100%;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #ad1, #ad2 {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  #news-grap, #news-grap-2 {
+    margin: 10px;
+    padding-top: 15px;
+  }
+
+  #grap {
+    width: 30px;
+    height: 25px;
+  }
+
+  #news-grap h3, #news-grap-2 h3 {
+    font-size: 16px;
+  }
+
+  #news-grap-2 img {
+    width: 30px;
+    height: 30px;
+    margin-top: 20px;
+    margin-left: 15px;
+  }
+
+  #ad2 h3 {
+    padding-top: 20px;
+    margin-bottom: 15px;
+  }
+
+  .popular-news-card {
+    padding-left: 15px;
+    margin-bottom: 12px;
+  }
+
+  .popular-news-card h4 {
+    margin-top: 30px;
+    margin-left: 5px;
+    font-size: 16px;
+  }
+
+  .popular-news-card h5 {
+    font-size: 13px;
+    margin-left: 8px;
+    margin-top: 10px;
+  }
+
+  .img_name {
+    width: 70px;
+    height: 90px;
+  }
+
+  .schedule-card {
+    padding-left: 8px;
+    margin-bottom: 12px;
+  }
+
+  .schedule-card h4 {
+    margin: 35px 10px;
+    font-size: 16px;
+  }
+
+  .onair-logo-1 {
+    width: 70px;
+    height: 90px;
+  }
+
+  .schedule-card-name {
+    margin: 8px 10px;
+  }
+
+  .schedule-card h5 {
+    font-size: 13px;
+  }
+
+  .schedule-card p {
+    font-size: 9px;
+  }
+
+  .onair-logo {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  #div-main {
+    width: 98%;
+    padding: 8px;
+    margin: 8px auto;
+  }
+
+  .first-anime {
+    height: 250px;
+    padding: 15px 5px;
+  }
+
+  .first-anime img {
+    height: 250px;
+  }
+
+  #first-anime-title {
+    font-size: 16px;
+    bottom: 35px;
+  }
+
+  .first-anime p {
+    font-size: 11px;
+  }
+
+  #detail_head {
+    padding-left: 0;
+    margin-left: 0;
+  }
+
+  #detail_head h2 {
+    font-size: 16px;
+    margin-left: 0;
+    padding-left: 0;
+  }
+
+  .anime-news-card {
+    min-height: 300px;
+  }
+
+  .anime-news-card img {
+    height: 160px;
+  }
+
+  .anime-news-card h3 {
+    font-size: 14px;
+  }
+
+  #detail {
+    font-size: 10px;
+  }
+
+  .popular-news-card h5, .schedule-card h5 {
+    font-size: 12px;
+  }
+
+  .img_name, .onair-logo-1 {
+    width: 60px;
+    height: 80px;
+  }
+}

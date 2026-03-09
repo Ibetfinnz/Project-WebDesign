@@ -1,0 +1,354 @@
+.div_main_detail{
+    background-color: white;
+    display: flex;
+}
+
+#div_detail{
+    margin: 20px;
+    width: 800px;
+    background-color: white;
+}
+
+#img_detail{
+    width: 800px;
+    height: 500px;
+    border-radius: 6px;
+    margin-top: 30px;
+}
+
+#head_detail{
+    background-color: white;
+    color: #000;
+    margin: 20px 15px;
+}
+
+.in_detail{
+    color: #000;
+    background-color: white;
+    margin: 20px 15px;
+    font-size: 14px;
+}
+
+#summary{
+    background-color: #FFEBDD;
+    padding: 18px 15px;
+    margin: 20px 15px;
+    border: 1px solid #FFA462;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#summary h3{
+    background-color: #FFEBDD;
+    color: #FFA462;
+}
+
+#summary p{
+    font-size: 14px;
+    background-color: #FFEBDD;
+    color: #000;
+    margin: 5px 10px;
+}
+
+#summary_1{
+    display: flex;
+    background-color: #FFEBDD;
+}
+
+#summary_1 img{
+    width: 44px;
+    height: 35px;
+}
+
+#comment_heart{
+    display: flex;
+    background-color: white;
+    margin: 15px 15px;
+}
+
+#comment_heart img{
+    width: 35px;
+    height: 32px;
+    margin-left: 20px;
+}
+
+#comment_heart p{
+    margin: 4px 6px;
+    font-size: 14px;
+    color: #000;
+    background-color: white;
+}
+
+
+.user_id{
+    display: flex;
+    flex-direction: column;
+    color: #000;
+    font-size: 14px;
+    background-color: white;
+}
+
+.user_name{
+    background-color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.user_comment{
+    background-color: white;
+}
+
+#detail_new{
+    width: 300px;
+    height: 900px;
+    background-color: #C12FD8;
+    margin-top: 85px;
+    margin-left: 20px;
+    min-height: fit-content;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#detail_new h3{
+    background-color: #C12FD8;
+    margin: 20px 20px;
+}
+
+#img_detail_1{
+    width: 260px;
+    height: 150px;
+    margin: 10px 20px;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+#h4_anime{
+    margin: 0px 25px;
+}
+
+#anime_one{
+    background-color: #C12FD8;
+    transition: transform 0.3s ease;
+}
+
+#anime_one:hover{
+    transform: scale(1.03);
+}
+
+#anime_one h4{
+    background-color: #C12FD8;
+}
+
+.card-anime{
+    background-color: #C12FD8;
+    display: flex;
+    margin: 20px 15px;
+    transition: transform 0.3s ease;
+}
+
+.card-anime:hover{
+    transform: scale(1.03);
+}
+
+.card-anime img{
+    width: 130px;
+    height: 100px;
+    border-radius: 3px;
+}
+
+.card-anime h4{
+    background-color: #C12FD8;
+    margin: 15px 10px;
+}
+
+@media (max-width: 1024px) {
+  .div_main_detail {
+    flex-direction: column;
+  }
+
+  #div_detail {
+    width: 100%;
+    margin: 10px;
+    box-sizing: border-box;
+  }
+
+  #img_detail {
+    width: 100%;
+    height: 400px;
+  }
+
+  #detail_new {
+    width: 100%;
+    height: auto;
+    margin: 20px 10px;
+    margin-left: 10px;
+    box-sizing: border-box;
+  }
+
+  #img_detail_1 {
+    width: calc(100% - 40px);
+    height: 200px;
+  }
+
+  .card-anime img {
+    width: 110px;
+    height: 85px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .div_main_detail {
+    flex-direction: column;
+    padding: 0 5px;
+  }
+
+  #div_detail {
+    width: 100%;
+    margin: 8px 0;
+    box-sizing: border-box;
+  }
+
+  #img_detail {
+    width: 100%;
+    height: 280px;
+    margin-top: 15px;
+  }
+
+  #head_detail {
+    margin: 15px 10px;
+    font-size: 20px;
+  }
+
+  .in_detail {
+    margin: 15px 10px;
+    font-size: 13px;
+  }
+
+  #summary {
+    margin: 15px 10px;
+    padding: 14px 12px;
+  }
+
+  #summary p {
+    font-size: 13px;
+  }
+
+  #summary_1 img {
+    width: 36px;
+    height: 28px;
+  }
+
+  #comment_heart {
+    margin: 12px 10px;
+  }
+
+  #comment_heart img {
+    width: 28px;
+    height: 26px;
+    margin-left: 10px;
+  }
+
+
+  .user_name {
+    font-size: 14px;
+  }
+
+  .user_id {
+    font-size: 13px;
+  }
+
+  #detail_new {
+    width: calc(100% - 16px);
+    height: auto;
+    margin: 15px 8px;
+    box-sizing: border-box;
+  }
+
+  #img_detail_1 {
+    width: calc(100% - 40px);
+    height: 180px;
+  }
+
+  .card-anime {
+    margin: 15px 10px;
+  }
+
+  .card-anime img {
+    width: 100px;
+    height: 80px;
+  }
+
+  .card-anime h4 {
+    font-size: 13px;
+    margin: 10px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  #img_detail {
+    height: 220px;
+    border-radius: 4px;
+  }
+
+  #head_detail {
+    font-size: 18px;
+    margin: 12px 8px;
+  }
+
+  .in_detail {
+    font-size: 12px;
+    margin: 12px 8px;
+  }
+
+  #summary {
+    margin: 12px 8px;
+    padding: 12px 10px;
+  }
+
+  #summary h3 {
+    font-size: 15px;
+  }
+
+  #summary p {
+    font-size: 12px;
+    margin: 4px 6px;
+  }
+
+  .comment_name {
+    margin: 10px 8px;
+    padding: 10px 6px;
+  }
+
+  .comment_name img {
+    width: 32px;
+    height: 28px;
+  }
+
+  .user_name {
+    font-size: 13px;
+  }
+
+  #detail_new {
+    margin: 10px 5px;
+    width: calc(100% - 10px);
+  }
+
+  #img_detail_1 {
+    height: 150px;
+  }
+
+  .card-anime img {
+    width: 85px;
+    height: 70px;
+  }
+
+  .card-anime h4 {
+    font-size: 12px;
+    margin: 8px 6px;
+  }
+
+  #h4_anime {
+    margin: 0 15px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,206 @@
+.back_home{
+    background-color: white;
+}
+
+.back_home a:hover{
+    color: #f3beea;
+}
+
+.back_home a {
+    text-decoration: none;
+    color: #C12FD8;
+    background-color: white;
+}
+
+.back_home span{
+    margin-left: 5px;
+    margin-right: 5px;
+    background-color: white;
+    font-size: 23px;
+}
+
+option {
+  color: #333;
+  background-color: white;
+  font-size: 12px;
+  padding: 4px;
+}
+
+#filter-bar{
+    margin: 20px;
+    display: flex;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    border-radius: 4px;
+    justify-items: center;
+    align-items: center;
+}
+
+#search-bar{
+    margin: 20px;
+    color: #000;
+    margin-left: 100px;
+}
+
+#search-bar input{
+    width: 350px;
+    height: 35px; 
+    border-radius: 4px;
+    background-color: white;
+    color: #000;
+    border: 1px solid #ccc; 
+    padding: 0 10px;
+    margin-top: 10px;
+    outline: none; 
+    transition: border-color 0.3s;
+}
+
+#categories-bar{
+    margin: 20px;
+    color: #000;
+}
+
+#categories-bar select{
+    width: 150px;
+    height: 35px;
+    margin-top: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    padding-left: 5px;
+    background-color: white;
+    outline: none; 
+    transition: border-color 0.3s;
+    color: #8b8b8b;
+}
+
+#sord_day{
+    margin: 20px;
+    color: #000;
+}
+#sord_day select{
+    width: 150px;
+    height: 35px;
+    margin-top: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    padding-left: 5px;
+    background-color: white;
+    outline: none; 
+    transition: border-color 0.3s;
+    color: #8b8b8b;
+}
+
+#sord_Popular{
+    margin: 20px;
+    color: #000;
+} 
+#sord_Popular select{
+    width: 150px;
+    height: 35px;
+    margin-top: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    padding-left: 5px;
+    background-color: white;
+    outline: none; 
+    transition: border-color 0.3s;
+    color: #8b8b8b;
+}
+
+#anime_all{
+    display: grid;
+    margin-left: 25px;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 29px;
+    width: 99%;
+    padding-top: 20px;
+    background-color: #fff;
+}
+
+@media (max-width: 1024px) {
+  #filter-bar {
+    flex-wrap: wrap;
+    margin: 15px;
+    gap: 5px;
+  }
+
+  #search-bar {
+    margin-left: 20px;
+  }
+
+  #search-bar input {
+    width: 250px;
+  }
+
+  #anime_all {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 15px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .back_home span {
+    font-size: 18px;
+  }
+
+  #filter-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 10px;
+    padding: 10px;
+    gap: 0px;
+  }
+
+  #search-bar {
+    margin: 8px 10px;
+    width: 100%;
+  }
+
+  #search-bar input {
+    width: 95%;
+    box-sizing: border-box;
+  }
+
+  #categories-bar,
+  #sord_day,
+  #sord_Popular {
+    margin: 8px 10px;
+    width: 95%;
+  }
+
+  #categories-bar select,
+  #sord_day select,
+  #sord_Popular select {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #anime_all {
+    grid-template-columns: repeat(1, 1fr);
+    margin-left: 10px;
+    row-gap: 20px;
+    width: 97%;
+  }
+}
+
+@media (max-width: 480px) {
+  #filter-bar {
+    margin: 8px;
+    padding: 8px;
+  }
+
+  #search-bar,
+  #categories-bar,
+  #sord_day,
+  #sord_Popular {
+    margin: 6px 8px;
+  }
+
+  #anime_all {
+    grid-template-columns: repeat(1, 1fr);
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 95%;
+    row-gap: 15px;
+  }
+}
